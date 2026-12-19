@@ -6,6 +6,7 @@
 <meta name="color-scheme" content="dark">
 <title>Walking On — every walk on one map</title>
 <meta name="description" content="Walking On for iPhone puts every walk you have ever taken on one heat map, so you can see the streets you have not tried yet. Your step count, big, on the first screen. No account, nothing leaves your iPhone.">
+<meta name="apple-itunes-app" content="app-id=6822375615">
 <link rel="canonical" href="https://walkingon.nsergeevich.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Walking On">
@@ -90,17 +91,17 @@
   }
 
   .tagline { color: var(--text); margin-top: 22px; font-size: 18px; text-shadow: 0 1px 12px rgba(0, 0, 0, 0.9), 0 0 3px rgba(0, 0, 0, 0.9); }
-  .store-note {
+  .store-link {
     display: inline-block;
     margin-top: 28px;
     padding: 12px 22px;
-    border: 1px solid var(--line);
     border-radius: 999px;
-    background: rgba(18, 19, 22, 0.82);
-    -webkit-backdrop-filter: blur(8px);
-    backdrop-filter: blur(8px);
+    background: var(--flap-text);
+    color: var(--flap);
     font-weight: 600;
+    text-decoration: none;
   }
+  .store-link:hover { background: var(--glow); color: var(--flap); }
   .store-sub { display: block; margin-top: 12px; color: var(--text); font-size: 14px; text-shadow: 0 1px 10px rgba(0, 0, 0, 0.9), 0 0 3px rgba(0, 0, 0, 0.9); }
 
   section { margin-top: 52px; }
@@ -152,7 +153,7 @@
       <span class="word" aria-hidden="true"><span class="flap">O</span><span class="flap">N</span></span>
     </h1>
     <p class="tagline">Every walk on one heat map. See where you haven&rsquo;t been yet.</p>
-    <span class="store-note">Coming soon to the App Store</span>
+    <a class="store-link" href="https://apps.apple.com/app/id6822375615">Download on the App Store</a>
     <span class="store-sub">iPhone &middot; iOS 18 or later &middot; English &middot; Русский</span>
   </header>
 
